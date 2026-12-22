@@ -5,13 +5,15 @@
 For every r ≥ 8, deleting a matching refutes the conjecture of Caro, Lauri and Zarb (arXiv:1405.1812v1, §5, p. 16) and answers negatively the question of Caro and Tuza (arXiv:2612.16388v1, §6(1), p. 11) about maximizing edges when degree-monotone paths have at most r vertices. At order (3r²−11r−6)/2 a connected graph beats the best complete r-partite graph with distinct part sizes by three edges. A second choice of parameters gives a gain quadratic in r.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25510048](https://doi.org/10.5281/zenodo.25510048)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25510047](https://doi.org/10.5281/zenodo.25510047)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [caro-degree-monotone-extremal-equality](https://mathesis-omega-research.apps.chrono-ai.fun/papers/caro-degree-monotone-extremal-equality?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/caro-degree-monotone-extremal-equality?version=2
+Haobo Ma, Wenlin Zhang (2026). Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza. Mathesis, version 2. https://doi.org/10.5281/zenodo.25510048
 
 ## Statement progress
 
