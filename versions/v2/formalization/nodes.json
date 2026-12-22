@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma",
+          "orcid": "0009-0008-4944-977X"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang",
+          "orcid": "0009-0005-2414-7968"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:caro-degree-monotone-extremal-equality:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "27dcfdaed99ed217bed4503a649deb9497d0148b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/27dcfdaed99ed217bed4503a649deb9497d0148b/D5/S3/Combinatorics/Graph/DegreeMonotone/CaroDegreeMonotoneExtremalRefutation.lean"
+      },
+      "lineage": "collected:caro-degree-monotone-extremal-equality:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "caro-degree-monotone-extremal-equality",
+      "scope": "in_scope",
+      "statement": "Let $m,r,s$ be integers with $m\\ge3$ and $3\\le s<r$. Put\n\\[\n n=rm+\\binom r2-s,\\qquad L=\\frac{s(2m+2r-s-3)}2,\\qquad\n D=\\frac{s(2r-3s-2m+3)}4.\n\\]\nIf $L$ is even and $D>0$, there is a connected $r$-partite simple graph\non $n$ vertices with $B_r(n)+D$ edges, where $B_r(n)$ is the largest edge\ncount of a complete $r$-partite graph with distinct positive part sizes\non $n$ vertices. Adjacent vertices have unequal degrees, and the longest\npath with weakly monotone degrees has exactly $r$ vertices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
+      "toolchain": null,
+      "version": 2,
+      "work": "caro-degree-monotone-extremal-equality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma",
+          "orcid": "0009-0008-4944-977X"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang",
+          "orcid": "0009-0005-2414-7968"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:caro-degree-monotone-extremal-equality:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "27dcfdaed99ed217bed4503a649deb9497d0148b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/27dcfdaed99ed217bed4503a649deb9497d0148b/D5/S3/Combinatorics/Graph/DegreeMonotone/CaroDegreeMonotoneExtremalRefutation.lean"
+      },
+      "lineage": "collected:caro-degree-monotone-extremal-equality:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "caro-degree-monotone-extremal-equality",
+      "scope": "in_scope",
+      "statement": "For each integer $r\\ge8$ set $n=(3r^2-11r-6)/2$. There is a connected\n$r$-partite graph of order $n$ with maximum degree-monotone path order\n$r$ and three more edges than the densest complete $r$-partite graph\nof that order with distinct positive part sizes.\nFor $r=12u$ and $n=3r+\\binom r2-4u$ with $u$ a positive integer,\nthe analogous excess can be $12u^2-3u$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
+      "toolchain": null,
+      "version": 2,
+      "work": "caro-degree-monotone-extremal-equality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma",
+          "orcid": "0009-0008-4944-977X"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang",
+          "orcid": "0009-0005-2414-7968"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:caro-degree-monotone-extremal-equality:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "27dcfdaed99ed217bed4503a649deb9497d0148b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/27dcfdaed99ed217bed4503a649deb9497d0148b/D5/S3/Combinatorics/Graph/DegreeMonotone/CaroDegreeMonotoneExtremalRefutation.lean"
+      },
+      "lineage": "collected:caro-degree-monotone-extremal-equality:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "caro-degree-monotone-extremal-equality",
+      "scope": "in_scope",
+      "statement": "Let $AT_r(n,0)$ be the maximum edge count among $r$-colorable graphs\nof order $n$ without equal-degree edges \\cite[p.~2]{ct}.\nFor integers $m\\ge3$ and $3\\le s<r$, set $n=rm+\\binom r2-s$\nand $D=s(2r-3s-2m+3)/4$. If $4\\mid s(2m+2r-s-3)$ and $D>0$, then\n$AT_r(n,0)\\ge B_r(n)+D$, where $B_r(n)$ is the maximum edge count\nfor complete $r$-partite graphs of order $n$ with distinct positive\npart sizes. In particular $AT_8(49,0)\\ge1024$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
+      "toolchain": null,
+      "version": 2,
+      "work": "caro-degree-monotone-extremal-equality"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 61318,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "924f2f35e52bb5f9f2ee4c53a6853ee7057eecc3a4d2bfc8e70c998616b95361",
+      "sha256": "924f2f35e52bb5f9f2ee4c53a6853ee7057eecc3a4d2bfc8e70c998616b95361"
+    },
+    "source": {
+      "bytes": 6944,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "f38b5c313b54cb6aa2b26ea784429eb42f0954c7fc0829ea67cb468a9d1314c6",
+      "sha256": "f38b5c313b54cb6aa2b26ea784429eb42f0954c7fc0829ea67cb468a9d1314c6"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For every r ≥ 8, deleting a matching refutes the conjecture of Caro, Lauri and Zarb (arXiv:1405.1812v1, §5, p. 16) and answers negatively the question of Caro and Tuza (arXiv:2612.16388v1, §6(1), p. 11) about maximizing edges when degree-monotone paths have at most r vertices. At order (3r²−11r−6)/2 a connected graph beats the best complete r-partite graph with distinct part sizes by three edges. A second choice of parameters gives a gain quadratic in r.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma",
+        "orcid": "0009-0008-4944-977X"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang",
+        "orcid": "0009-0005-2414-7968"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "27dcfdaed99ed217bed4503a649deb9497d0148b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/27dcfdaed99ed217bed4503a649deb9497d0148b/D5/S3/Combinatorics/Graph/DegreeMonotone/CaroDegreeMonotoneExtremalRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 61318,
+      "sha256": "924f2f35e52bb5f9f2ee4c53a6853ee7057eecc3a4d2bfc8e70c998616b95361",
+      "url": "/api/v1/collected-papers/caro-degree-monotone-extremal-equality/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-22T02:23:33.292712767Z",
+    "record": "caro-degree-monotone-extremal-equality",
+    "repository_name": "10.5281-zenodo.25510047-counterexamples-for-the-degree-monotone-path-conjecture-of-caro-lauri-and",
+    "source": {
+      "bytes": 6944,
+      "sha256": "f38b5c313b54cb6aa2b26ea784429eb42f0954c7fc0829ea67cb468a9d1314c6",
+      "url": "/api/v1/collected-papers/caro-degree-monotone-extremal-equality/files/source?version=2"
+    },
+    "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-22T02:23:33.292712767Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "caro-degree-monotone-extremal-equality"
+  }
+}

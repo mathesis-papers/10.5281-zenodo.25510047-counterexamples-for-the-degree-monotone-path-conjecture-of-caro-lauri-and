@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-22"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/caro-degree-monotone-extremal-equality?version=2"
+license: "CC-BY-4.0"

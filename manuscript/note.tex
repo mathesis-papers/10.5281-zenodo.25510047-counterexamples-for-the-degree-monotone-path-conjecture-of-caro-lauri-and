@@ -1,0 +1,207 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Extremal graph theory; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore, Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every $r\ge8$, deleting a matching refutes the conjecture of
+Caro, Lauri and Zarb \cite[\S5, p.~16]{clz} and answers negatively the
+question of Caro and Tuza \cite[\S6(1), p.~11]{ct} about maximizing
+edges when degree-monotone paths have at most $r$ vertices.
+At order $(3r^2-11r-6)/2$ a connected graph beats the best complete
+$r$-partite graph with distinct part sizes by three edges.
+A second choice of parameters gives a gain quadratic in $r$.
+\end{abstract}
+
+\section{The two extremal equalities}
+In a finite simple graph $G$, write $\operatorname{mp}(G)$ for the maximum
+number of vertices in a simple path whose degrees in $G$ are weakly increasing
+or weakly decreasing. For $r\ge2$ and $n\ge\binom{r+1}{2}$, write
+\[
+ B_r(n)=\max\left\{\sum_{i<j}a_i a_j:\quad
+ 1\le a_1<\cdots<a_r,\quad \sum_{i=1}^r a_i=n,\quad a_i\in\mathbb Z\right\}.
+\]
+The score counts the edges of the complete multipartite graph with these
+part sizes. Distinct sizes give distinct degrees across parts.
+
+Caro, Lauri and Zarb \cite[Proposition~3.4, p.~12, and \S5, p.~16]{clz}
+write $g(n,k)=B_{k-1}(n)$ and use $f(n,k)$ for the graph maximum with
+$\operatorname{mp}(G)<k$. They introduce $\operatorname{mp}(G)$ for
+connected graphs \cite[\S1, p.~2]{clz}. They write
+\lq\lq we do conjecture that in fact, $f(n,k)=g(n,k)$ for
+$n\ge\frac{(k-1)(k+2)}{2}$\rq\rq{} \cite[\S5, p.~16]{clz}.
+
+Caro and Tuza reverse the letters and allow all graphs
+\cite[pp.~2--3]{ct}. They ask \lq\lq whether $g(n,r+1)=f(n,r+1)$ holds
+for all $n\ge\binom{r+1}{2}$, or to find the largest (or all) $n$ for
+which non-complete $r$-partite constructions can beat $f(n,r+1)$\rq\rq{}
+\cite[\S6(1), p.~11]{ct}. Their Corollary~10 on p.~10 gives equality
+for sufficiently large $n$ at fixed $r$. We exhibit exceptional orders
+even in the connected case.
+
+\section{Shortening the largest parts}
+Matching deletions have precedents in singular Tur\'an problems.
+Caro and Tuza use matchings and 2-factors to separate degree classes
+\cite[Construction~39, p.~35]{ct19}. Gerbner, Patk\'os, Tuza and Vizer
+shorten selected equal parts and delete a perfect matching to preserve
+degree differences \cite[p.~7]{gptv}. Here we start with consecutive
+sizes and compare the cost of the matching with the gain from
+shortening the largest parts instead of the smallest.
+
+\newpage
+\begin{theorem}
+Let $m,r,s$ be integers with $m\ge3$ and $3\le s<r$. Put
+\[
+ n=rm+\binom r2-s,\qquad L=\frac{s(2m+2r-s-3)}2,\qquad
+ D=\frac{s(2r-3s-2m+3)}4.
+\]
+If $L$ is even and $D>0$, there is a connected $r$-partite simple graph
+on $n$ vertices with $B_r(n)+D$ edges, where $B_r(n)$ is the largest edge
+count of a complete $r$-partite graph with distinct positive part sizes
+on $n$ vertices. Adjacent vertices have unequal degrees, and the longest
+path with weakly monotone degrees has exactly $r$ vertices.
+\end{theorem}
+
+\begin{proof}
+Write $c_i=m+i-1$ for $1\le i\le r$. Form a complete multipartite graph
+with part sizes $c_i$ for $i\le r-s$ and $c_i-1$ for $i>r-s$.
+The last $s$ parts contain $L$ vertices. Their sizes run from
+$x=m+r-s-1$ to $x+s-1$. The largest size is at most $L/2$, since
+the two preceding sizes sum to $2(x+s-1)-3\ge x+s-1$.
+List these vertices consecutively by part. Pair position $j$ with
+$j+L/2$ for $1\le j\le L/2$. No block contains both positions, so
+the pairs are edges and form a perfect matching on these parts.
+
+Delete this matching. Every vertex in part $i$ now has degree $n-c_i$.
+The first part is still complete to its complement, giving connectivity.
+Every edge changes degree, so a weakly monotone path visits at most
+$r$ degree classes. Conversely, choose one vertex in each part in order,
+avoiding the preceding vertex's missing partner whenever necessary.
+Each part has at least three vertices, so this gives a decreasing path
+on $r$ vertices.
+
+For the benchmark one shortens the \emph{first} $s$ sizes $c_i$ by one.
+This is Proposition~4(i) of Caro and Tuza \cite[p.~4]{ct} with
+$t=m-1$ and $q=r-s$. To see it directly, minimizing $\sum_i a_i^2$
+maximizes the edge count $(n^2-\sum_i a_i^2)/2$. The integers
+$b_i=a_i-i+1$ are positive, nondecreasing and sum to $rm-s$.
+If their range is at least two, increase the last minimum $b_i$ by one
+and decrease the first maximum $b_j$ by one. This preserves order,
+even for adjacent indices by the assumed gap, and decreases the square
+sum of the $a_i$ by $2(a_j-a_i-1)>0$. Hence the unique optimum has
+$s$ entries $b_i=m-1$ followed by $r-s$ entries $b_i=m$.
+
+Shortening a part of size $c$ saves $c-1$ within-part pairs.
+The saving for the last $s$ parts exceeds that for the first $s$ by
+\[
+ \sum_{i=1}^s(c_{r-s+i}-c_i)=s(r-s).
+\]
+Both graphs have order $n$. Subtracting the $L/2$ matching edges leaves
+the claimed excess $s(r-s)-L/2=D$.
+\end{proof}
+
+\begin{corollary}
+For each integer $r\ge8$ set $n=(3r^2-11r-6)/2$. There is a connected
+$r$-partite graph of order $n$ with maximum degree-monotone path order
+$r$ and three more edges than the densest complete $r$-partite graph
+of that order with distinct positive part sizes.
+For $r=12u$ and $n=3r+\binom r2-4u$ with $u$ a positive integer,
+the analogous excess can be $12u^2-3u$.
+\end{corollary}
+\begin{proof}
+Take $(m,s)=(r-5,3)$, giving $L=6(r-4)$ and $D=3$.
+For the second assertion take $(m,s)=(3,4u)$, so $L=2u(20u+3)$
+and $D=u(12u-3)$. In both cases
+$n-r(r+3)/2=r(m-2)-s>0$, so both source thresholds are met
+with $k=r+1$.
+\end{proof}
+
+\section{The example at order 49}
+For $(r,m,s)=(8,3,3)$ the optimal distinct sizes are
+$(2,3,4,6,7,8,9,10)$, of square sum 359. Thus
+$B_8(49)=(49^2-359)/2=1021$. The construction has sizes
+$(3,4,5,6,7,7,8,9)$ and $1024$ edges. For an explicit choice of
+matching, label the last three parts $A,B,C$ starting at index 1
+in each and delete
+\[
+ A_iB_i\ (1\le i\le3),\quad A_{i+3}C_i\ (1\le i\le4),\quad
+ B_{i+3}C_{i+4}\ (1\le i\le5).
+\]
+These pairs cover the three parts exactly once. The eight degrees
+decrease from 46 to 39. One vertex from each of the first five parts
+followed by $A_1,B_4,C_1$ gives the promised path.
+
+\begin{corollary}
+Let $AT_r(n,0)$ be the maximum edge count among $r$-colorable graphs
+of order $n$ without equal-degree edges \cite[p.~2]{ct}.
+For integers $m\ge3$ and $3\le s<r$, set $n=rm+\binom r2-s$
+and $D=s(2r-3s-2m+3)/4$. If $4\mid s(2m+2r-s-3)$ and $D>0$, then
+$AT_r(n,0)\ge B_r(n)+D$, where $B_r(n)$ is the maximum edge count
+for complete $r$-partite graphs of order $n$ with distinct positive
+part sizes. In particular $AT_8(49,0)\ge1024$.
+\end{corollary}
+\begin{proof}
+The divisibility condition makes the matching's vertex count even.
+Color the graph of Theorem~1 by part. Each edge joins vertices of
+different degrees, as required. Take $(r,m,s)=(8,3,3)$ for the last bound.
+\end{proof}
+
+The example determines neither graph maximum
+nor the last exceptional order. For the separate saturation minimum
+in \cite[\S6(3), p.~11]{ct}, see Davoodi \cite[Theorem~1.1, p.~2]{dav}
+and Ran\dj elovi\'c \cite[Corollary~2 and Theorems~3--4, p.~2]{ran}.
+
+\paragraph{Proof scope.}
+The Lean \href{https://github.com/the-omega-institute/trureturing/blob/27dcfdaed99ed217bed4503a649deb9497d0148b/D5/S3/Combinatorics/Graph/DegreeMonotone/CaroDegreeMonotoneExtremalRefutation.lean}{declaration \texttt{result}}
+negates both universal equalities using the connected 49-vertex graph,
+its 1024 edges, the path bound of eight and a finite evaluation of
+both benchmark scores. The path attaining eight, the general construction,
+the balancing proof and the chromatic bound are written arguments.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\bibitem{clz} Y. Caro, J. Lauri and C. Zarb, \emph{Degree Monotone Paths},
+Bull. Inst. Combin. Appl. \textbf{74} (2015), 84--102.
+Locators are to \href{https://arxiv.org/pdf/1405.1812v1}{arXiv:1405.1812v1}.
+\bibitem{ct} Y. Caro and Z. Tuza, \emph{The Albertson--Tur\'an problem and
+degree-monotone paths}, \href{https://arxiv.org/pdf/2612.16388v1}{arXiv:2612.16388v1} (2026).
+\bibitem{ct19} Y. Caro and Z. Tuza, \emph{Singular Ramsey and Tur\'an numbers},
+\href{https://arxiv.org/pdf/1901.09412v1}{arXiv:1901.09412v1} (2019).
+\bibitem{gptv} D. Gerbner, B. Patk\'os, Z. Tuza and M. Vizer,
+\emph{Singular Tur\'an numbers and WORM-colorings},
+\href{https://arxiv.org/pdf/1909.04980v1}{arXiv:1909.04980v1} (2019).
+\bibitem{dav} A. Davoodi, \emph{Degree-monotone path saturation with bounded
+average degree}, \href{https://arxiv.org/pdf/2612.23384v1}{arXiv:2612.23384v1} (2026).
+\bibitem{ran} \v{Z}. Ran\dj elovi\'c, \emph{On the saturation number for
+degree-monotone paths}, \href{https://arxiv.org/pdf/2612.26514v1}{arXiv:2612.26514v1} (2026).
+\end{thebibliography}
+\endgroup
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
+
